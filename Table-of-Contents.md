@@ -1,3 +1,3 @@
-# Local Environment Setup
-# Tools installations - Jdk8, Jenkins, GIT, Apache Maven
-# 
+- Local Environment Setup
+- Tools installations - Jdk8, Jenkins, GIT, Apache Maven
+- 
