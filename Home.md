@@ -10,6 +10,7 @@ II.Types of Jenkins Jobs
 III. Monitoring JVM
  - JVM memory Usage
  - Monitor JVM metrics using VisualVM tool
+
 IV. Build tools  --> Maven/Gradle
   - Apache Maven Basics
   - Generate different Java Projects
