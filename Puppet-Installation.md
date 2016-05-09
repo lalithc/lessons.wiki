@@ -1,5 +1,4 @@
-## On the Master
-##------------------
+### On the Master
 1. change hostname by changing the following configuration:
 
  a. vi /etc/sysconfig/network
@@ -21,8 +20,7 @@
      this command will install all the required puppet packages including hiera tools.
   c. Test the version: puppet --version , ruby --version, hiera --version
 
-## On the Agent
-------------
+### On the Agent
 1.change hostname by changing the following configuration. [REPEAT the above STEPS] 
 2. Install puppet agent using the following steps:
 
@@ -32,7 +30,7 @@
      this command will install all the required puppet packages including hiera tools.
   c. Test the version: puppet --version , ruby --version, hiera --version 
   
-## Configure SSL settings between Puppet master and agent servers:
+### Configure SSL settings between Puppet master and agent servers:
 
  a. On the Agent: 
      puppet agent -t --server=master.localdomain --environment=dev
