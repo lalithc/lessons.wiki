@@ -58,7 +58,9 @@ Info: Caching certificate for ca
 Exiting; no certificate found and waitforcert is disabled
   
 
-    b. On the Master:  Run the following command to sign the request
+    b. On the Master:  
+
+Run the following command to sign the request
 
          puppet cert --sign puppet.localdomain
          
