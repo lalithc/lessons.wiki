@@ -55,14 +55,15 @@ tar/elasticsearch/2.3.2/elasticsearch-2.3.2.tar.gz -
  Test the environemnt 
 
 
-<ipaddress>:9200/
+<<ipaddress>>:9200/
 
-<ipaddress>:9200/_plugin/kopf
+<<ipaddress>>:9200/_plugin/kopf
 
-<ipaddress>:9200/_plugin/head
+<<ipaddress>>:9200/_plugin/head
 
 explore cat API
-1.<ipaddress>:9200/_cat
+
+1.<<ipaddress>>:9200/_cat
  will give list of API's.               
   
 
