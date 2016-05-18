@@ -48,6 +48,7 @@ yum install xinetd
  
 iv. Install the NRPE daemon
 cd /root/download/nrpe-2.15
+https://assets.nagios.com/downloads/nagioscore/docs/nrpe/NRPE.pdf
  
 Compile the NRPE addon.
  
